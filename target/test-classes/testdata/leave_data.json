@@ -1,0 +1,14 @@
+{
+  "createLeaveType":  { "name": "Paternity Leave", "yearlyAllotment": 5.0, "carryForwardLimit": 0.0 },
+  "updateLeaveType":  { "name": "Paternity Leave Updated", "yearlyAllotment": 7.0, "carryForwardLimit": 0.0 },
+  "allocateBalances": { "year": 2026 },
+  "applyLeave": {
+    "employeeProfileId": 5,
+    "leaveTypeId": 2,
+    "startDate": "2026-06-16",
+    "endDate":   "2026-06-17",
+    "daysRequested": 2.0
+  },
+  "approveLeave": { "status": "APPROVED" },
+  "rejectLeave":  { "status": "REJECTED" }
+}

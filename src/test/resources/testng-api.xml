@@ -1,0 +1,58 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Rivio HRMS — Full API Test Suite" verbose="1">
+
+    <test name="Module 1: Authentication and Users">
+        <classes>
+            <class name="com.rivio.api.tests.AuthTest"/>
+        </classes>
+    </test>
+
+    <test name="Module 2: Roles and Permissions">
+        <classes>
+            <class name="com.rivio.api.tests.RolesPermissionsTest"/>
+        </classes>
+    </test>
+
+    <test name="Module 3: Company Structure">
+        <classes>
+            <class name="com.rivio.api.tests.CompanyStructureTest"/>
+        </classes>
+    </test>
+
+    <test name="Module 4: Employee Management">
+        <classes>
+            <class name="com.rivio.api.tests.EmployeeManagementTest"/>
+        </classes>
+    </test>
+
+    <test name="Module 5: Leave Management">
+        <classes>
+            <class name="com.rivio.api.tests.LeaveManagementTest"/>
+        </classes>
+    </test>
+
+    <test name="Module 6: Attendance and Scheduling">
+        <classes>
+            <class name="com.rivio.api.tests.AttendanceTest"/>
+        </classes>
+    </test>
+
+    <test name="Module 7: Applicant Tracking System">
+        <classes>
+            <class name="com.rivio.api.tests.ATSTest"/>
+        </classes>
+    </test>
+
+    <test name="Module 8: Payroll Management">
+        <classes>
+            <class name="com.rivio.api.tests.PayrollTest"/>
+        </classes>
+    </test>
+
+    <test name="Module 9: Dashboard Analytics">
+        <classes>
+            <class name="com.rivio.api.tests.DashboardTest"/>
+        </classes>
+    </test>
+
+</suite>

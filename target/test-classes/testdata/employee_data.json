@@ -1,0 +1,22 @@
+{
+  "updateJobDetails": {
+    "departmentId": 2,
+    "designationId": 2,
+    "locationId": 1,
+    "reportsToProfileId": 1
+  },
+  "updateBasicInfo": {
+    "phoneNo": "9998887776",
+    "bankAccount": "HDFC0001"
+  },
+  "updateStatus": {
+    "status": "NOTICE_PERIOD",
+    "exitDate": "2026-07-01",
+    "overridePastDate": false
+  },
+  "revertStatus": {
+    "status": "ACTIVE",
+    "exitDate": null,
+    "overridePastDate": false
+  }
+}

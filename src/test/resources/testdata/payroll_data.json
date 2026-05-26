@@ -1,0 +1,6 @@
+{
+  "createSalaryComponent": { "name": "Transport Allowance", "type": "EARNING",   "value": 5000.00 },
+  "updateSalaryComponent": { "name": "Transport Allowance", "type": "EARNING",   "value": 6000.00 },
+  "createPayCycle": { "cycleName": "June 2026", "fromDate": "2026-06-01", "toDate": "2026-06-30" },
+  "finalizePayCycle": { "status": "FINALIZED" }
+}

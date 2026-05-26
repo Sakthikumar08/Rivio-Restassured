@@ -1,0 +1,11 @@
+{
+  "punchIn": {
+    "employeeProfileId": 5,
+    "date":    "2099-01-01",
+    "punchIn": "2099-01-01T09:00:00",
+    "punchOut": null
+  },
+  "punchOut":    { "punchOut": "2099-01-01T18:00:00" },
+  "createHoliday": { "date": "2099-12-25", "name": "Christmas Day" },
+  "updateWorkDay":  { "isWorkingDay": false }
+}

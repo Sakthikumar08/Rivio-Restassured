@@ -1,0 +1,12 @@
+{
+  "createJobOpening":     { "title": "QA Automation Engineer", "departmentId": 3, "locationId": 1 },
+  "createJobOpeningDel":  { "title": "Temp Job Opening Delete", "departmentId": 1, "locationId": 1 },
+  "updateJobStatus":      { "status": "CLOSED" },
+  "applyCandidate": {
+    "name":      "Alice Johnson",
+    "email":     "alice.johnson.test@email.com",
+    "resumeUrl": "https://example.com/alice_resume.pdf"
+  },
+  "updateStageInterviewing": { "stage": "INTERVIEWING" },
+  "updateStageOffered":      { "stage": "OFFERED" }
+}

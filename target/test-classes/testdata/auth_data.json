@@ -1,0 +1,9 @@
+{
+  "superAdmin": { "email": "admin@rivio.com", "password": "password" },
+  "hr":         { "email": "hr@rivio.com",    "password": "password" },
+  "manager":    { "email": "manager@rivio.com","password": "password" },
+  "payroll":    { "email": "payroll@rivio.com","password": "password" },
+  "employee":   { "email": "employee@rivio.com","password": "password"},
+  "newUser":    { "email": "api.test.user@rivio.com", "password": "Test@12345", "roleId": 5 },
+  "resetPassword": { "newPassword": "NewTest@12345" }
+}

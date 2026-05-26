@@ -1,0 +1,8 @@
+{
+  "createLocation":    { "name": "Mumbai Office",         "currencyCode": "INR", "timezone": "Asia/Kolkata" },
+  "updateLocation":    { "name": "Mumbai Hub",            "currencyCode": "INR", "timezone": "Asia/Kolkata" },
+  "createDepartment":  { "name": "API Test Department",   "managerUserId": 1 },
+  "updateDepartment":  { "name": "API Dept Updated",      "managerUserId": 1 },
+  "createDesignation": { "title": "API Test Engineer",    "departmentId": 1 },
+  "updateDesignation": { "title": "Senior API Engineer",  "departmentId": 1 }
+}

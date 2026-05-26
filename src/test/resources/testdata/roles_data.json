@@ -1,0 +1,5 @@
+{
+  "createRole": { "name": "API Test Role" },
+  "updateRole": { "name": "API Test Role Updated" },
+  "bindPermissions": [9]
+}
